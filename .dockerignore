@@ -1,0 +1,8 @@
+node_modules
+.git
+.github
+admin-panel
+docs
+examples
+sdks
+server/node_modules

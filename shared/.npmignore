@@ -1,0 +1,6 @@
+node_modules
+src
+vitest.config.ts
+tsconfig.json
+tsconfig.tsbuildinfo
+coverage

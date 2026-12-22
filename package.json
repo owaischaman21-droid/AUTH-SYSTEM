@@ -1,0 +1,32 @@
+{
+  "name": "melody-auth",
+  "version": "1.3.8",
+  "description": "A turnkey OAuth & authentication system.",
+  "license": "MIT",
+  "author": "Baozier",
+  "repository": "https://github.com/ValueMelody/melody-auth",
+  "scripts": {
+    "lint:check": "eslint ./ --ext .ts,.tsx,.js,.cjs",
+    "lint:fix": "eslint ./ --fix --ext .ts,.tsx,.js,.cjs",
+    "docs:build": "vuepress build docs",
+    "docs:dev": "vuepress dev docs",
+    "node:dev": "concurrently --kill-others-on-fail --names server,admin --prefix-colors blue,magenta \"npm --prefix server run node:dev\" \"npm --prefix admin-panel run dev\"",
+    "s2s:generate": "cd server && npm run swagger:generate:s2s && cd ../admin-panel && npm run service:generate"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.15.0",
+    "@typescript-eslint/parser": "^7.15.0",
+    "@vuepress/bundler-vite": "^2.0.0-rc.24",
+    "@vuepress/theme-default": "^2.0.0-rc.112",
+    "concurrently": "^10.0.5",
+    "eslint": "^8.52.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-import-resolver-typescript": "^3.6.1",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-react": "^7.34.2",
+    "eslint-plugin-react-hooks": "^4.6.2",
+    "sass-embedded": "^1.85.0",
+    "vue": "^3.4.0",
+    "vuepress": "^2.0.0-rc.24"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "env": {
+    "es2021": true,
+    "browser": true
+  },
+  "extends": [
+    "standard",
+    "plugin:import/recommended",
+    "plugin:react/recommended",
+    "plugin:react-hooks/recommended"
+  ],
+  "parser": "@typescript-eslint/parser",
+  "ignorePatterns": ["**/dist/*", "**/next-env.d.ts"],
+  "plugins": [
+    "@typescript-eslint"
+  ],
+  "settings": {
+    "react": {
+      "version": "18.2.0"
+    },
+    "import/parsers": {
+      "@typescript-eslint/parser": [".ts"]
+    },
+    "import/resolver": {
+      "typescript": {
+        "project": [
+          "server/tsconfig.json",
+          "admin-panel/tsconfig.json"
+        ]
+      }
+    }
+  },
+  "rules": {
+    "no-useless-constructor": "off",
+    "react/no-unknown-property": "off",
+    "react/jsx-max-props-per-line": "error",
+    "react/jsx-indent-props": ["error", 2],
+    "react/jsx-first-prop-new-line": ["error",  "multiline"],
+    "react/jsx-indent": ["error", 2],
+    "jsx-quotes": ["error", "prefer-single"],
+    "react/prop-types": "off",
+    "react/react-in-jsx-scope": "off",
+    "import/order": "error",
+    "object-property-newline": "error",
+    "object-curly-newline": ["error", { "multiline": true, "minProperties": 2 }],
+    "newline-per-chained-call": ["error", { "ignoreChainWithDepth": 2 }],
+    "function-paren-newline": ["error", { "minItems": 2 }],
+    "function-call-argument-newline": ["error"],
+    "arrow-parens": "error",
+    "indent": ["error", 2],
+    "object-shorthand": "error",
+    "max-len": ["error", { "code": 120, "tabWidth": 2, "ignoreStrings": true, "ignoreTemplateLiterals": true }],
+    "@typescript-eslint/member-delimiter-style": "error",
+    "no-unused-vars": "off",
+    "@typescript-eslint/no-unused-vars": "error",
+    "comma-dangle": "off",
+    "@typescript-eslint/comma-dangle": ["error", "always-multiline"],
+    "no-undef": "off",
+    "import/no-named-as-default-member": "off",
+    "no-use-before-define": "off",
+    "no-console": ["error", { "allow": ["warn", "error", "info"] }]
+  }
+}
